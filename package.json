@@ -1,0 +1,59 @@
+{
+  "name": "pure-cose",
+  "version": "0.1.0",
+  "description": "Functional COSE (RFC 9052/9053) for JavaScript and TypeScript: Sign1, Mac0, Encrypt0 and COSE_Key over WebCrypto, built on pure-cbor",
+  "author": "Dave Tonge",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/davidgtonge/pure-cose.git"
+  },
+  "homepage": "https://github.com/davidgtonge/pure-cose#readme",
+  "bugs": "https://github.com/davidgtonge/pure-cose/issues",
+  "keywords": [
+    "cose",
+    "rfc9052",
+    "rfc9053",
+    "cbor",
+    "cwt",
+    "webcrypto",
+    "sign1",
+    "mac0",
+    "encrypt0",
+    "cose-key",
+    "typescript"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "lint": "tsc -p tsconfig.json --noEmit && oxlint -D correctness -D suspicious src",
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "bench": "npm run build && node bench/bench.mjs",
+    "prepublishOnly": "npm run lint && npm test"
+  },
+  "dependencies": {
+    "pure-cbor": "^1.1.0"
+  },
+  "devDependencies": {
+    "oxlint": "^1.95.0",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
