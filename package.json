@@ -47,11 +47,11 @@
     "prepublishOnly": "npm run lint && npm test"
   },
   "dependencies": {
-    "pure-cbor": "^1.1.0"
+    "pure-cbor": "^1.1.1"
   },
   "devDependencies": {
-    "oxlint": "^1.95.0",
-    "typescript": "^5.8.3"
+    "oxlint": "^1.96.0",
+    "typescript": "^7.0.2"
   },
   "engines": {
     "node": ">=22"
